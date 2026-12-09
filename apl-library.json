@@ -1,18 +1,19 @@
 {
-  "name": "groq",
-  "version": "1.0.0",
-  "title": "مكتبة groq للغة APL",
-  "description": "واجهة Groq. كلمات عربية للغة APL تلف حزمة groq.",
-  "entry": "groq_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "groq"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "groq"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-groq"
+ "name": "groq",
+ "version": "1.0.0",
+ "title": "مكتبة groq للغة APL",
+ "description": "واجهة Groq. كلمات عربية للغة APL تلف حزمة groq.",
+ "entry": "groq_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "groq"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "groq"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-groq",
+ "package": "groq"
 }
