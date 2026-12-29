@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة groq للغة APL
 
 واجهة Groq. كلمات عربية للغة APL تلف حزمة Python الحقيقية `groq`.
